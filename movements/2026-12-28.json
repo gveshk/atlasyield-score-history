@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-28",
+ "version": "mt-1",
+ "scorerVersion": "2.4.1",
+ "comparedWith": "2026-12-27",
+ "universe": {
+  "vaultCount": 496,
+  "tvlUsd": 39637964110,
+  "medianComposite": 78.08,
+  "bands": {
+   "Balanced": 237,
+   "Conservative": 239,
+   "Aggressive": 20
+  }
+ },
+ "universeBefore": {
+  "vaultCount": 496,
+  "tvlUsd": 39649141849,
+  "medianComposite": 77.86,
+  "bands": {
+   "Balanced": 237,
+   "Conservative": 238,
+   "Aggressive": 21
+  }
+ },
+ "basis": "same-version",
+ "basisNote": "Compared with 2026-12-27, both under scorer 2.4.1.",
+ "movements": [
+  {
+   "vaultId": "kamino:792703809:91b1opzhnuqobflzxgmnyt5qdrkoqv8fdsdqbmh4wbxy",
+   "name": "Kamino Private Credit USDC",
+   "chainId": 792703809,
+   "protocolId": "kamino",
+   "asset": "USDC",
+   "kind": "band_down",
+   "before": "Conservative",
+   "after": "Balanced",
+   "delta": null,
+   "tvl": 1717853.34,
+   "note": "score 71.2 → 69.9"
+  },
+  {
+   "vaultId": "kamino:792703809:91b1opzhnuqobflzxgmnyt5qdrkoqv8fdsdqbmh4wbxy",
+   "name": "Kamino Private Credit USDC",
+   "chainId": 792703809,
+   "protocolId": "kamino",
+   "asset": "USDC",
+   "kind": "apy_drop",
+   "before": 6.97,
+   "after": 0.36,
+   "delta": -6.61,
+   "tvl": 1717853.34
+  },
+  {
+   "vaultId": "morpho:42161:0x390c1bb01f3f627144a40617e287d4ce3d5abcfa",
+   "name": "Morpho Gauntlet USDG Premium",
+   "chainId": 42161,
+   "protocolId": "morpho",
+   "asset": "GTUSDGP",
+   "kind": "band_up",
+   "before": "Balanced",
+   "after": "Conservative",
+   "delta": null,
+   "tvl": 59632741.82,
+   "note": "score 68.6 → 70.4"
+  },
+  {
+   "vaultId": "morpho:42161:0xbeeff72b77e7584a450e887125f25e8d8819016a",
+   "name": "Morpho Steakhouse USDG Pro",
+   "chainId": 42161,
+   "protocolId": "morpho",
+   "asset": "BBQUSDG",
+   "kind": "band_up",
+   "before": "Balanced",
+   "after": "Conservative",
+   "delta": null,
+   "tvl": 57809360.92,
+   "note": "score 68.5 → 70.4"
+  },
+  {
+   "vaultId": "kamino:792703809:hoffqvzunggpeahe42e1dqnyswjjckorfgibn6npt2or",
+   "name": "Kamino RockawayX SOL",
+   "chainId": 792703809,
+   "protocolId": "kamino",
+   "asset": "SOL",
+   "kind": "score_up",
+   "before": 59.11,
+   "after": 64.45,
+   "delta": 5.34,
+   "tvl": 448321.58
+  }
+ ],
+ "alerts": [
+  {
+   "vaultId": "kamino:792703809:91b1opzhnuqobflzxgmnyt5qdrkoqv8fdsdqbmh4wbxy",
+   "name": "Kamino Private Credit USDC",
+   "chainId": 792703809,
+   "protocolId": "kamino",
+   "asset": "USDC",
+   "id": "2026-12-28:yield_collapse:kamino:792703809:91b1opzhnuqobflzxgmnyt5qdrkoqv8fdsdqbmh4wbxy",
+   "date": "2026-12-28",
+   "rule": "yield_collapse",
+   "severity": "medium",
+   "headline": "APY fell to 0.36% from a 7-day median of 6.82%",
+   "scoreBefore": 71.18,
+   "scoreAfter": 69.94,
+   "bandBefore": "Conservative",
+   "bandAfter": "Balanced",
+   "apyBefore": 6.97,
+   "apyAfter": 0.36,
+   "tvlBefore": 1717853,
+   "tvlAfter": 1718082,
+   "evidence": [
+    "yield -4.1",
+    "sustainability -2.0"
+   ],
+   "comparedWith": "2026-12-27",
+   "detail": {
+    "pillarsBefore": {
+     "yield": 80.99,
+     "safety": 67.74,
+     "liquidity": 59.06,
+     "sustainability": 81.04
+    },
+    "pillarsAfter": {
+     "yield": 76.86,
+     "safety": 67.26,
+     "liquidity": 59.42,
+     "sustainability": 79.05
+    },
+    "withdrawableBefore": 234060,
+    "withdrawableAfter": 236546,
+    "utilizationBefore": null,
+    "utilizationAfter": null,
+    "series": [
+     {
+      "date": "2026-11-29",
+      "tvl": 7323394,
+      "apy": 7.6
+     },
+     {
+      "date": "2026-11-30",
+      "tvl": 7324936,
+      "apy": 7.6
+     },
+     {
+      "date": "2026-12-01",
+      "tvl": 7325946,
+      "apy": 7.6
+     },
+     {
+      "date": "2026-12-02",
+      "tvl": 7328644,
+      "apy": 7.6
+     },
+     {
+      "date": "2026-12-03",
+      "tvl": 7329580,
+      "apy": 7.6
+     },
+     {
+      "date": "2026-12-04",
+      "tvl": 7330775,
+      "apy": 7.59
+     },
+     {
+      "date": "2026-12-05",
+      "tvl": 7332531,
+      "apy": 7.6
+     },
+     {
+      "date": "2026-12-06",
+      "tvl": 7330422,
+      "apy": 7.57
+     },
+     {
+      "date": "2026-12-07",
+      "tvl": 7332762,
+      "apy": 7.57
+     },
+     {
+      "date": "2026-12-08",
+      "tvl": 7334839,
+      "apy": 7.57
+     },
+     {
+      "date": "2026-12-09",
+      "tvl": 7335512,
+      "apy": 7.57
+     },
+     {
+      "date": "2026-12-10",
+      "tvl": 7337480,
+      "apy": 7.53
+     },
+     {
+      "date": "2026-12-11",
+      "tvl": 7358334,
+      "apy": 8.2
+     },
+     {
+      "date": "2026-12-12",
+      "tvl": 6071593,
+      "apy": 2.12
+     },
+     {
+      "date": "2026-12-13",
+      "tvl": 6071931,
+      "apy": 2.16
+     },
+     {
+      "date": "2026-12-14",
+      "tvl": 6052262,
+      "apy": 2.12
+     },
+     {
+      "date": "2026-12-15",
+      "tvl": 6052319,
+      "apy": 2.02
+     },
+     {
+      "date": "2026-12-16",
+      "tvl": 6052681,
+      "apy": 2.03
+     },
+     {
+      "date": "2026-12-17",
+      "tvl": 6052802,
+      "apy": 2.1
+     },
+     {
+      "date": "2026-12-18",
+      "tvl": 1758340,
+      "apy": 6.82
+     },
+     {
+      "date": "2026-12-19",
+      "tvl": 1758730,
+      "apy": 6.91
+     },
+     {
+      "date": "2026-12-20",
+      "tvl": 1759138,
+      "apy": 6.87
+     },
+     {
+      "date": "2026-12-21",
+      "tvl": 1759042,
+      "apy": 6.82
+     },
+     {
+      "date": "2026-12-22",
+      "tvl": 1759291,
+      "apy": 6.82
+     },
+     {
+      "date": "2026-12-23",
+      "tvl": 1759573,
+      "apy": 6.82
+     },
+     {
+      "date": "2026-12-24",
+      "tvl": 1759974,
+      "apy": 6.81
+     },
+     {
+      "date": "2026-12-25",
+      "tvl": 1717217,
+      "apy": 6.97
+     },
+     {
+      "date": "2026-12-26",
+      "tvl": 1717631,
+      "apy": 6.97
+     },
+     {
+      "date": "2026-12-27",
+      "tvl": 1717853,
+      "apy": 6.97
+     },
+     {
+      "date": "2026-12-28",
+      "tvl": 1718082,
+      "apy": 0.36
+     }
+    ]
+   },
+   "rules": [
+    "yield_collapse"
+   ]
+  }
+ ],
+ "suppressed": [],
+ "counts": {
+  "movements": {
+   "band_down": 1,
+   "apy_drop": 1,
+   "band_up": 2,
+   "score_up": 1
+  },
+  "alerts": {
+   "yield_collapse": 1
+  }
+ },
+ "publishedAt": "2026-12-28T00:10:10.581Z"
+}
