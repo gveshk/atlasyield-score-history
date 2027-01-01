@@ -1,14 +1,24 @@
 {
- "date": "2026-12-31",
- "publishedAt": "2026-12-31T00:10:11.768Z",
+ "date": "2027-01-01",
+ "publishedAt": "2027-01-01T00:10:10.526Z",
  "version": "mt-1",
  "windowDays": 30,
  "today": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "version": "mt-1",
   "scorerVersion": "2.4.1",
-  "comparedWith": "2026-12-30",
+  "comparedWith": "2026-12-31",
   "universe": {
+   "vaultCount": 494,
+   "tvlUsd": 39683680874,
+   "medianComposite": 78.16,
+   "bands": {
+    "Balanced": 234,
+    "Conservative": 239,
+    "Aggressive": 21
+   }
+  },
+  "universeBefore": {
    "vaultCount": 492,
    "tvlUsd": 39636502618,
    "medianComposite": 78.67,
@@ -18,170 +28,21 @@
     "Aggressive": 18
    }
   },
-  "universeBefore": {
-   "vaultCount": 492,
-   "tvlUsd": 39240204902,
-   "medianComposite": 78.19,
-   "bands": {
-    "Balanced": 237,
-    "Conservative": 236,
-    "Aggressive": 19
-   }
-  },
   "basis": "same-version",
-  "basisNote": "Compared with 2026-12-30, both under scorer 2.4.1.",
+  "basisNote": "Compared with 2026-12-31, both under scorer 2.4.1.",
   "movements": [
-   {
-    "vaultId": "yearn-v3:1:0x1fc80cfcf5b345b904a0fb36d4222196ed9eb8a5",
-    "name": "Yearn V3 Curve DOLA-sUSDe Factory yVault",
-    "chainId": 1,
-    "protocolId": "yearn-v3",
-    "asset": "DOLA-sUSDe",
-    "kind": "band_down",
-    "before": "Balanced",
-    "after": "Aggressive",
-    "delta": null,
-    "tvl": 367846.1,
-    "note": "score unchanged: size rule (TVL)"
-   },
-   {
-    "vaultId": "aave-v3:1:0x6b175474e89094c44da98b954eedeac495271d0f",
-    "name": "Aave V3 DAI",
-    "chainId": 1,
-    "protocolId": "aave-v3",
-    "asset": "DAI",
-    "kind": "score_down",
-    "before": 85.01,
-    "after": 79.9,
-    "delta": -5.11,
-    "tvl": 103591971.05
-   },
-   {
-    "vaultId": "morpho:8453:0x5435bc53f2c61298167cdb11cdf0db2bfa259ca0",
-    "name": "Morpho UltraYield USDC",
-    "chainId": 8453,
-    "protocolId": "morpho",
-    "asset": "USDC",
-    "kind": "score_down",
-    "before": 83.78,
-    "after": 78.24,
-    "delta": -5.54,
-    "tvl": 382640.83
-   },
-   {
-    "vaultId": "morpho:1:0xa0804346780b4c2e3be118ac957d1db82f9d7484",
-    "name": "Morpho Smokehouse USDT",
-    "chainId": 1,
-    "protocolId": "morpho",
-    "asset": "USDT",
-    "kind": "tvl_out",
-    "before": 18920387,
-    "after": 14161257,
-    "delta": -4759130,
-    "tvl": 18920387.09,
-    "note": "-25%"
-   },
-   {
-    "vaultId": "aave-v3:8453:0x80a94c36747cf51b2fbabdff045f6d22c1930ed1",
-    "name": "Aave V3 WRSETH",
-    "chainId": 8453,
-    "protocolId": "aave-v3",
-    "asset": "wrsETH",
-    "kind": "tvl_out",
-    "before": 14865373,
-    "after": 6803643,
-    "delta": -8061730,
-    "tvl": 14865372.51,
-    "note": "-54%"
-   },
-   {
-    "vaultId": "morpho:8453:0x8effa741061aaa2d8a5012a9b09a2d31d8b628d7",
-    "name": "Morpho ARCHITECT Global Value",
-    "chainId": 8453,
-    "protocolId": "morpho",
-    "asset": "USDC",
-    "kind": "tvl_out",
-    "before": 973275,
-    "after": 764650,
-    "delta": -208625,
-    "tvl": 973274.98,
-    "note": "-21%"
-   },
-   {
-    "vaultId": "morpho:8453:0x5435bc53f2c61298167cdb11cdf0db2bfa259ca0",
-    "name": "Morpho UltraYield USDC",
-    "chainId": 8453,
-    "protocolId": "morpho",
-    "asset": "USDC",
-    "kind": "tvl_out",
-    "before": 382641,
-    "after": 261445,
-    "delta": -121196,
-    "tvl": 382640.83,
-    "note": "-32%"
-   },
-   {
-    "vaultId": "morpho:8453:0xe74c499fa461af1844fca84204490877787ced56",
-    "name": "Morpho Yield Clearstar USDC",
-    "chainId": 8453,
-    "protocolId": "morpho",
-    "asset": "USDC",
-    "kind": "tvl_out",
-    "before": 258716,
-    "after": 188431,
-    "delta": -70285,
-    "tvl": 258716.41,
-    "note": "-27%"
-   },
-   {
-    "vaultId": "morpho:1:0xbeeff89abb7815ccd5182bd1ff82c4a4f8fcb13d",
-    "name": "Morpho Steakhouse High Yield Instant",
-    "chainId": 1,
-    "protocolId": "morpho",
-    "asset": "AUSD",
-    "kind": "apy_drop",
-    "before": 5.59,
-    "after": 2.17,
-    "delta": -3.42,
-    "tvl": 1460453.04
-   },
-   {
-    "vaultId": "morpho:1:0x54210d3f1a066413891af9e17210e787d5c6e3f4",
-    "name": "Morpho Kabu USDC",
-    "chainId": 1,
-    "protocolId": "morpho",
-    "asset": "USDC",
-    "kind": "apy_drop",
-    "before": 9.36,
-    "after": 0.79,
-    "delta": -8.57,
-    "tvl": 344653.11
-   },
-   {
-    "vaultId": "morpho:42161:0xbeeff72b77e7584a450e887125f25e8d8819016a",
-    "name": "Morpho Steakhouse USDG Pro",
-    "chainId": 42161,
-    "protocolId": "morpho",
-    "asset": "BBQUSDG",
-    "kind": "band_up",
-    "before": "Balanced",
-    "after": "Conservative",
-    "delta": null,
-    "tvl": 57984647.69,
-    "note": "score unchanged: size rule (TVL)"
-   },
    {
     "vaultId": "morpho:1:0x9a1d6bd5b8642c41f25e0958129b85f8e1176f3e",
     "name": "Morpho Gauntlet USDC Frontier",
     "chainId": 1,
     "protocolId": "morpho",
     "asset": "USDC",
-    "kind": "band_up",
-    "before": "Balanced",
-    "after": "Conservative",
+    "kind": "band_down",
+    "before": "Conservative",
+    "after": "Balanced",
     "delta": null,
-    "tvl": 22581762.68,
-    "note": "score 68.7 → 76.5"
+    "tvl": 22597483.1,
+    "note": "score 76.5 → 69.4"
    },
    {
     "vaultId": "morpho:1:0xbeeff047c03714965a54b671a37c18bef6b96210",
@@ -189,38 +50,51 @@
     "chainId": 1,
     "protocolId": "morpho",
     "asset": "USDC",
-    "kind": "band_up",
-    "before": "Balanced",
-    "after": "Conservative",
+    "kind": "band_down",
+    "before": "Conservative",
+    "after": "Balanced",
     "delta": null,
-    "tvl": 10980218.56,
-    "note": "score 69.2 → 70.3"
+    "tvl": 10581399.96,
+    "note": "score 70.3 → 69.4"
    },
    {
-    "vaultId": "aave-v3:42161:0xf329e36c7bf6e5e86ce2150875a84ce77f477375",
-    "name": "Aave V3 AAVE",
-    "chainId": 42161,
-    "protocolId": "aave-v3",
-    "asset": "AAVE",
-    "kind": "band_up",
-    "before": "Balanced",
-    "after": "Conservative",
+    "vaultId": "morpho:8453:0x8b12106a70fe2f8bb255f691f1cf9a9ccfb278af",
+    "name": "Morpho Noon Ecosystem Vault",
+    "chainId": 8453,
+    "protocolId": "morpho",
+    "asset": "USDC",
+    "kind": "band_down",
+    "before": "Conservative",
+    "after": "Balanced",
     "delta": null,
-    "tvl": 997984.9,
-    "note": "score unchanged: size rule (TVL)"
+    "tvl": 4032833.84,
+    "note": "score 71.2 → 68.2"
    },
    {
-    "vaultId": "morpho:1:0x36cfe1568461e499391ef0a555300f1ae2da2439",
-    "name": "Morpho Api3 dCOMP USDC",
+    "vaultId": "morpho:1:0xce13e39534082fcf8f13f6d84e6d95414d14271e",
+    "name": "Morpho Stake DAO frxUSD High Yield",
+    "chainId": 1,
+    "protocolId": "morpho",
+    "asset": "frxUSD",
+    "kind": "band_down",
+    "before": "Balanced",
+    "after": "Aggressive",
+    "delta": null,
+    "tvl": 522373.91,
+    "note": "score 70.0 → 51.4"
+   },
+   {
+    "vaultId": "morpho:1:0x54210d3f1a066413891af9e17210e787d5c6e3f4",
+    "name": "Morpho Kabu USDC",
     "chainId": 1,
     "protocolId": "morpho",
     "asset": "USDC",
-    "kind": "band_up",
-    "before": "Aggressive",
-    "after": "Balanced",
+    "kind": "band_down",
+    "before": "Balanced",
+    "after": "Aggressive",
     "delta": null,
-    "tvl": 920620.73,
-    "note": "score 48.9 → 76.8"
+    "tvl": 344315.71,
+    "note": "score 83.2 → 54.0"
    },
    {
     "vaultId": "morpho:1:0x9a1d6bd5b8642c41f25e0958129b85f8e1176f3e",
@@ -228,124 +102,99 @@
     "chainId": 1,
     "protocolId": "morpho",
     "asset": "USDC",
-    "kind": "score_up",
-    "before": 68.66,
-    "after": 76.52,
-    "delta": 7.86,
-    "tvl": 22581762.68
+    "kind": "score_down",
+    "before": 76.52,
+    "after": 69.39,
+    "delta": -7.13,
+    "tvl": 22597483.1
    },
    {
-    "vaultId": "aave-v3:1:0x68215b6533c47ff9f7125ac95adf00fe4a62f79e",
-    "name": "Aave V3 USDC",
-    "chainId": 1,
-    "protocolId": "aave-v3",
-    "asset": "USDC",
-    "kind": "score_up",
-    "before": 82.78,
-    "after": 89.68,
-    "delta": 6.9,
-    "tvl": 2898210.04
-   },
-   {
-    "vaultId": "morpho:1:0xf42bca228d9bd3e2f8ee65fec3d21de1063882d4",
-    "name": "Morpho sky.money USDS Risk Capital",
+    "vaultId": "morpho:1:0x3bd9adae6643ddcddd02746b8b60075e56df9478",
+    "name": "Morpho RockawayX Tori Ecosystem",
     "chainId": 1,
     "protocolId": "morpho",
+    "asset": "USDC",
+    "kind": "score_down",
+    "before": 78.25,
+    "after": 73.01,
+    "delta": -5.24,
+    "tvl": 7557958.88
+   },
+   {
+    "vaultId": "morpho:1:0xce13e39534082fcf8f13f6d84e6d95414d14271e",
+    "name": "Morpho Stake DAO frxUSD High Yield",
+    "chainId": 1,
+    "protocolId": "morpho",
+    "asset": "frxUSD",
+    "kind": "score_down",
+    "before": 69.99,
+    "after": 51.42,
+    "delta": -18.57,
+    "tvl": 522373.91
+   },
+   {
+    "vaultId": "morpho:1:0x54210d3f1a066413891af9e17210e787d5c6e3f4",
+    "name": "Morpho Kabu USDC",
+    "chainId": 1,
+    "protocolId": "morpho",
+    "asset": "USDC",
+    "kind": "score_down",
+    "before": 83.16,
+    "after": 54,
+    "delta": -29.16,
+    "tvl": 344315.71
+   },
+   {
+    "vaultId": "yearn-v3:1:0x182863131f9a4630ff9e27830d945b1413e347e8",
+    "name": "Yearn V3 USDS-1 yVault",
+    "chainId": 1,
+    "protocolId": "yearn-v3",
     "asset": "USDS",
-    "kind": "score_up",
-    "before": 75.73,
-    "after": 80.96,
-    "delta": 5.23,
-    "tvl": 1449368.13
+    "kind": "tvl_out",
+    "before": 24911635,
+    "after": 18543713,
+    "delta": -6367922,
+    "tvl": 24911634.92,
+    "note": "-26%"
    },
    {
-    "vaultId": "morpho:1:0x36cfe1568461e499391ef0a555300f1ae2da2439",
-    "name": "Morpho Api3 dCOMP USDC",
+    "vaultId": "yearn-v3:1:0xc9f01b5c6048b064e6d925d1c2d7206d4feef8a3",
+    "name": "Yearn V3 Spark USDS Compounder",
+    "chainId": 1,
+    "protocolId": "yearn-v3",
+    "asset": "USDS",
+    "kind": "tvl_out",
+    "before": 21960427,
+    "after": 15579520,
+    "delta": -6380907,
+    "tvl": 21960427.3,
+    "note": "-29%"
+   },
+   {
+    "vaultId": "morpho:1:0x038d362028f89bcea7f598afb8d6ff44b0a16708",
+    "name": "Morpho Frax Ecosystem Accelerator",
     "chainId": 1,
     "protocolId": "morpho",
-    "asset": "USDC",
-    "kind": "score_up",
-    "before": 48.87,
-    "after": 76.83,
-    "delta": 27.96,
-    "tvl": 920620.73
+    "asset": "frxUSD",
+    "kind": "tvl_out",
+    "before": 1517062,
+    "after": 1110252,
+    "delta": -406810,
+    "tvl": 1517061.62,
+    "note": "-27%"
    },
    {
-    "vaultId": "morpho:42161:0x610d151ae40662ae148cdbaae1ea5904b6afae78",
-    "name": "Morpho Gauntlet USDC Prime",
-    "chainId": 42161,
-    "protocolId": "morpho",
-    "asset": "USDC",
-    "kind": "score_up",
-    "before": 74.76,
-    "after": 81.52,
-    "delta": 6.76,
-    "tvl": 734285.54
-   },
-   {
-    "vaultId": "morpho:8453:0xa0e430870c4604ccfc7b38ca7845b1ff653d0ff1",
-    "name": "Morpho Moonwell Flagship ETH",
-    "chainId": 8453,
-    "protocolId": "morpho",
-    "asset": "WETH",
-    "kind": "tvl_in",
-    "before": 2410665,
-    "after": 2922224,
-    "delta": 511559,
-    "tvl": 2410664.64,
-    "note": "+21%"
-   },
-   {
-    "vaultId": "morpho:8453:0x94af495de1f56aa5576deb17986bdcee5dd9778d",
-    "name": "Morpho Gauntlet EURC Balanced",
-    "chainId": 8453,
-    "protocolId": "morpho",
-    "asset": "EURC",
-    "kind": "tvl_in",
-    "before": 1057615,
-    "after": 1413988,
-    "delta": 356373,
-    "tvl": 1057615.35,
-    "note": "+34%"
-   },
-   {
-    "vaultId": "morpho:42161:0x5c0c306aaa9f877de636f4d5822ca9f2e81563ba",
-    "name": "Morpho Steakhouse High Yield USDC",
-    "chainId": 42161,
-    "protocolId": "morpho",
-    "asset": "USDC",
-    "kind": "tvl_in",
-    "before": 366501,
-    "after": 489998,
-    "delta": 123497,
-    "tvl": 366501.11,
-    "note": "+34%"
-   },
-   {
-    "vaultId": "morpho:8453:0xe7d0dbe3493830e2ab62619211a2bff0fc60db42",
-    "name": "Morpho Yearn OG USDC V2",
-    "chainId": 8453,
-    "protocolId": "morpho",
-    "asset": "USDC",
-    "kind": "tvl_in",
-    "before": 276951,
-    "after": 353510,
-    "delta": 76559,
-    "tvl": 276951.33,
-    "note": "+28%"
-   },
-   {
-    "vaultId": "morpho:42161:0x7c574174da4b2be3f705c6244b4bfa0815a8b3ed",
-    "name": "Morpho Gauntlet USDC Prime",
-    "chainId": 42161,
-    "protocolId": "morpho",
-    "asset": "USDC",
-    "kind": "tvl_in",
-    "before": 273841,
-    "after": 335319,
-    "delta": 61478,
-    "tvl": 273840.78,
-    "note": "+22%"
+    "vaultId": "pendle:1:0x086ebbb744a8cd247e1606c5bec6d4cc54c25a6d",
+    "name": "Pendle USDx",
+    "chainId": 1,
+    "protocolId": "pendle",
+    "asset": "USDx",
+    "kind": "tvl_out",
+    "before": 468369,
+    "after": 170362,
+    "delta": -298007,
+    "tvl": 468368.62,
+    "note": "-64%"
    },
    {
     "vaultId": "aave-v3:8453:0x067ae75628177fd257c2b1e500993e1a0babcbd1",
@@ -353,60 +202,781 @@
     "chainId": 8453,
     "protocolId": "aave-v3",
     "asset": "GHO",
-    "kind": "apy_jump",
-    "before": 4.19,
-    "after": 8.38,
-    "delta": 4.19,
-    "tvl": 1054687.66
-   }
-  ],
-  "alerts": [
+    "kind": "apy_drop",
+    "before": 8.38,
+    "after": 4.03,
+    "delta": -4.35,
+    "tvl": 1054728.96
+   },
+   {
+    "vaultId": "morpho:1:0x36cfe1568461e499391ef0a555300f1ae2da2439",
+    "name": "Morpho Api3 dCOMP USDC",
+    "chainId": 1,
+    "protocolId": "morpho",
+    "asset": "USDC",
+    "kind": "apy_drop",
+    "before": 3.57,
+    "after": 0,
+    "delta": -3.57,
+    "tvl": 802655.16
+   },
+   {
+    "vaultId": "morpho:1:0xce13e39534082fcf8f13f6d84e6d95414d14271e",
+    "name": "Morpho Stake DAO frxUSD High Yield",
+    "chainId": 1,
+    "protocolId": "morpho",
+    "asset": "frxUSD",
+    "kind": "apy_drop",
+    "before": 6.28,
+    "after": 2.42,
+    "delta": -3.86,
+    "tvl": 522373.91
+   },
+   {
+    "vaultId": "pendle:1:0xb8858f53f71a127a7a6e2d015c722bfbeb1810c3",
+    "name": "Pendle mAPOLLO",
+    "chainId": 1,
+    "protocolId": "pendle",
+    "asset": "mAPOLLO",
+    "kind": "band_up",
+    "before": "Balanced",
+    "after": "Conservative",
+    "delta": null,
+    "tvl": 1644793.82,
+    "note": "score unchanged: size rule (TVL)"
+   },
+   {
+    "vaultId": "morpho:1:0x68aea7b82df6ccdf76235d46445ed83f85f845a3",
+    "name": "Morpho Yearn USDC",
+    "chainId": 1,
+    "protocolId": "morpho",
+    "asset": "USDC",
+    "kind": "band_up",
+    "before": "Balanced",
+    "after": "Conservative",
+    "delta": null,
+    "tvl": 794412.23,
+    "note": "score 79.6 → 80.7"
+   },
+   {
+    "vaultId": "morpho:1:0x79fd640000f8563a866322483524a4b48f1ed702",
+    "name": "Morpho Gauntlet USDT Frontier",
+    "chainId": 1,
+    "protocolId": "morpho",
+    "asset": "USDT",
+    "kind": "score_up",
+    "before": 79.33,
+    "after": 85.35,
+    "delta": 6.02,
+    "tvl": 6656486.58
+   },
+   {
+    "vaultId": "morpho:1:0x6859b34a9379122d25a9fa46f0882d434fee36c3",
+    "name": "Morpho Metronome msUSD Vault",
+    "chainId": 1,
+    "protocolId": "morpho",
+    "asset": "msUSD",
+    "kind": "score_up",
+    "before": 63.51,
+    "after": 68.6,
+    "delta": 5.09,
+    "tvl": 508452.26
+   },
+   {
+    "vaultId": "morpho:8453:0xcc4e96a59599a121014cb3351eaac44020aced29",
+    "name": "Morpho Re7 Venice ecosystem USDC",
+    "chainId": 8453,
+    "protocolId": "morpho",
+    "asset": "USDC",
+    "kind": "tvl_in",
+    "before": 17649403,
+    "after": 22282164,
+    "delta": 4632761,
+    "tvl": 17649402.8,
+    "note": "+26%"
+   },
    {
     "vaultId": "aave-v3:8453:0x80a94c36747cf51b2fbabdff045f6d22c1930ed1",
     "name": "Aave V3 WRSETH",
     "chainId": 8453,
     "protocolId": "aave-v3",
     "asset": "wrsETH",
-    "id": "2026-12-31:tvl_outflow:aave-v3:8453:0x80a94c36747cf51b2fbabdff045f6d22c1930ed1",
-    "date": "2026-12-31",
+    "kind": "tvl_in",
+    "before": 6803643,
+    "after": 19379424,
+    "delta": 12575781,
+    "tvl": 6803642.87,
+    "note": "+185%"
+   },
+   {
+    "vaultId": "morpho:1:0x68aea7b82df6ccdf76235d46445ed83f85f845a3",
+    "name": "Morpho Yearn USDC",
+    "chainId": 1,
+    "protocolId": "morpho",
+    "asset": "USDC",
+    "kind": "tvl_in",
+    "before": 794412,
+    "after": 4728394,
+    "delta": 3933982,
+    "tvl": 794412.23,
+    "note": "+495%"
+   },
+   {
+    "vaultId": "yearn-v3:1:0x1fc80cfcf5b345b904a0fb36d4222196ed9eb8a5",
+    "name": "Yearn V3 Curve DOLA-sUSDe Factory yVault",
+    "chainId": 1,
+    "protocolId": "yearn-v3",
+    "asset": "DOLA-sUSDe",
+    "kind": "tvl_in",
+    "before": 367638,
+    "after": 466926,
+    "delta": 99288,
+    "tvl": 367638.48,
+    "note": "+27%"
+   },
+   {
+    "vaultId": "aave-v3:1:0x7c0477d085ecb607cf8429f3ec91ae5e1e460f4f",
+    "name": "Aave V3 USDG",
+    "chainId": 1,
+    "protocolId": "aave-v3",
+    "asset": "USDG",
+    "kind": "apy_jump",
+    "before": 3.09,
+    "after": 5.42,
+    "delta": 2.33,
+    "tvl": 1746731.78
+   }
+  ],
+  "alerts": [
+   {
+    "vaultId": "yearn-v3:1:0x182863131f9a4630ff9e27830d945b1413e347e8",
+    "name": "Yearn V3 USDS-1 yVault",
+    "chainId": 1,
+    "protocolId": "yearn-v3",
+    "asset": "USDS",
+    "id": "2027-01-01:tvl_outflow:yearn-v3:1:0x182863131f9a4630ff9e27830d945b1413e347e8",
+    "date": "2027-01-01",
     "rule": "tvl_outflow",
-    "severity": "high",
-    "headline": "TVL out $8.1M (54%) in one day ($14.9M → $6.8M)",
-    "scoreBefore": 81.52,
-    "scoreAfter": 80.46,
+    "severity": "medium",
+    "headline": "TVL out $6.4M (26%) in one day ($24.9M → $18.5M)",
+    "scoreBefore": 88.92,
+    "scoreAfter": 88.68,
+    "bandBefore": "Conservative",
+    "bandAfter": "Conservative",
+    "apyBefore": 6.3,
+    "apyAfter": 6.22,
+    "tvlBefore": 24911635,
+    "tvlAfter": 18543713,
+    "evidence": [],
+    "comparedWith": "2026-12-31",
+    "detail": {
+     "pillarsBefore": {
+      "yield": 100,
+      "safety": 82.4,
+      "liquidity": 100,
+      "sustainability": 81.96
+     },
+     "pillarsAfter": {
+      "yield": 100,
+      "safety": 81.8,
+      "liquidity": 100,
+      "sustainability": 81.96
+     },
+     "withdrawableBefore": 24911635,
+     "withdrawableAfter": 18543713,
+     "utilizationBefore": null,
+     "utilizationAfter": null,
+     "series": [
+      {
+       "date": "2026-12-03",
+       "tvl": 24882602,
+       "apy": 5.16
+      },
+      {
+       "date": "2026-12-04",
+       "tvl": 24662129,
+       "apy": 5.05
+      },
+      {
+       "date": "2026-12-05",
+       "tvl": 24900445,
+       "apy": 5.15
+      },
+      {
+       "date": "2026-12-06",
+       "tvl": 24130174,
+       "apy": 5.25
+      },
+      {
+       "date": "2026-12-07",
+       "tvl": 22152804,
+       "apy": 5.24
+      },
+      {
+       "date": "2026-12-08",
+       "tvl": 22089963,
+       "apy": 5.25
+      },
+      {
+       "date": "2026-12-09",
+       "tvl": 18396129,
+       "apy": 5.45
+      },
+      {
+       "date": "2026-12-10",
+       "tvl": 18456662,
+       "apy": 5.68
+      },
+      {
+       "date": "2026-12-11",
+       "tvl": 18468742,
+       "apy": 5.87
+      },
+      {
+       "date": "2026-12-12",
+       "tvl": 18476280,
+       "apy": 6
+      },
+      {
+       "date": "2026-12-13",
+       "tvl": 18501674,
+       "apy": 6.05
+      },
+      {
+       "date": "2026-12-14",
+       "tvl": 18474951,
+       "apy": 5.99
+      },
+      {
+       "date": "2026-12-15",
+       "tvl": 18486138,
+       "apy": 5.89
+      },
+      {
+       "date": "2026-12-16",
+       "tvl": 18121757,
+       "apy": 5.9
+      },
+      {
+       "date": "2026-12-17",
+       "tvl": 18311534,
+       "apy": 5.93
+      },
+      {
+       "date": "2026-12-18",
+       "tvl": 18696664,
+       "apy": 5.97
+      },
+      {
+       "date": "2026-12-19",
+       "tvl": 18571260,
+       "apy": 6.04
+      },
+      {
+       "date": "2026-12-20",
+       "tvl": 18686685,
+       "apy": 6.04
+      },
+      {
+       "date": "2026-12-21",
+       "tvl": 18602335,
+       "apy": 6.01
+      },
+      {
+       "date": "2026-12-22",
+       "tvl": 23917236,
+       "apy": 6.13
+      },
+      {
+       "date": "2026-12-23",
+       "tvl": 23671146,
+       "apy": 6.26
+      },
+      {
+       "date": "2026-12-24",
+       "tvl": 23724753,
+       "apy": 6.32
+      },
+      {
+       "date": "2026-12-25",
+       "tvl": 23697375,
+       "apy": 6.41
+      },
+      {
+       "date": "2026-12-26",
+       "tvl": 16867330,
+       "apy": 6.58
+      },
+      {
+       "date": "2026-12-27",
+       "tvl": 22518244,
+       "apy": 6.55
+      },
+      {
+       "date": "2026-12-28",
+       "tvl": 23463027,
+       "apy": 6.5
+      },
+      {
+       "date": "2026-12-29",
+       "tvl": 24541005,
+       "apy": 6.45
+      },
+      {
+       "date": "2026-12-30",
+       "tvl": 25109902,
+       "apy": 6.38
+      },
+      {
+       "date": "2026-12-31",
+       "tvl": 24911635,
+       "apy": 6.3
+      },
+      {
+       "date": "2027-01-01",
+       "tvl": 18543713,
+       "apy": 6.22
+      }
+     ]
+    },
+    "rules": [
+     "tvl_outflow"
+    ]
+   },
+   {
+    "vaultId": "yearn-v3:1:0xc9f01b5c6048b064e6d925d1c2d7206d4feef8a3",
+    "name": "Yearn V3 Spark USDS Compounder",
+    "chainId": 1,
+    "protocolId": "yearn-v3",
+    "asset": "USDS",
+    "id": "2027-01-01:tvl_outflow:yearn-v3:1:0xc9f01b5c6048b064e6d925d1c2d7206d4feef8a3",
+    "date": "2027-01-01",
+    "rule": "tvl_outflow",
+    "severity": "medium",
+    "headline": "TVL out $6.4M (29%) in one day ($22.0M → $15.6M)",
+    "scoreBefore": 87.55,
+    "scoreAfter": 87.37,
+    "bandBefore": "Conservative",
+    "bandAfter": "Conservative",
+    "apyBefore": 6.07,
+    "apyAfter": 6.07,
+    "tvlBefore": 21960427,
+    "tvlAfter": 15579520,
+    "evidence": [],
+    "comparedWith": "2026-12-31",
+    "detail": {
+     "pillarsBefore": {
+      "yield": 98.52,
+      "safety": 79.64,
+      "liquidity": 100,
+      "sustainability": 81.96
+     },
+     "pillarsAfter": {
+      "yield": 99.03,
+      "safety": 78.99,
+      "liquidity": 100,
+      "sustainability": 81.96
+     },
+     "withdrawableBefore": 21960427,
+     "withdrawableAfter": 15579520,
+     "utilizationBefore": null,
+     "utilizationAfter": null,
+     "series": [
+      {
+       "date": "2026-12-03",
+       "tvl": 23838758,
+       "apy": 4.88
+      },
+      {
+       "date": "2026-12-04",
+       "tvl": 23624668,
+       "apy": 4.69
+      },
+      {
+       "date": "2026-12-05",
+       "tvl": 17502264,
+       "apy": 4.69
+      },
+      {
+       "date": "2026-12-06",
+       "tvl": 16733068,
+       "apy": 5.28
+      },
+      {
+       "date": "2026-12-07",
+       "tvl": 14752448,
+       "apy": 5.34
+      },
+      {
+       "date": "2026-12-08",
+       "tvl": 14695683,
+       "apy": 5.34
+      },
+      {
+       "date": "2026-12-09",
+       "tvl": 12284609,
+       "apy": 5.72
+      },
+      {
+       "date": "2026-12-10",
+       "tvl": 12337130,
+       "apy": 5.73
+      },
+      {
+       "date": "2026-12-11",
+       "tvl": 18931447,
+       "apy": 5.73
+      },
+      {
+       "date": "2026-12-12",
+       "tvl": 18934013,
+       "apy": 5.92
+      },
+      {
+       "date": "2026-12-13",
+       "tvl": 18964615,
+       "apy": 6.19
+      },
+      {
+       "date": "2026-12-14",
+       "tvl": 18937999,
+       "apy": 6.19
+      },
+      {
+       "date": "2026-12-15",
+       "tvl": 18946687,
+       "apy": 6.47
+      },
+      {
+       "date": "2026-12-16",
+       "tvl": 14547646,
+       "apy": 6.84
+      },
+      {
+       "date": "2026-12-17",
+       "tvl": 14735048,
+       "apy": 6.29
+      },
+      {
+       "date": "2026-12-18",
+       "tvl": 15104635,
+       "apy": 6.62
+      },
+      {
+       "date": "2026-12-19",
+       "tvl": 19035223,
+       "apy": 6.86
+      },
+      {
+       "date": "2026-12-20",
+       "tvl": 19150710,
+       "apy": 6.86
+      },
+      {
+       "date": "2026-12-21",
+       "tvl": 11684832,
+       "apy": 7.15
+      },
+      {
+       "date": "2026-12-22",
+       "tvl": 16869494,
+       "apy": 7.46
+      },
+      {
+       "date": "2026-12-23",
+       "tvl": 16607340,
+       "apy": 7.46
+      },
+      {
+       "date": "2026-12-24",
+       "tvl": 16601993,
+       "apy": 6.82
+      },
+      {
+       "date": "2026-12-25",
+       "tvl": 20461790,
+       "apy": 6.72
+      },
+      {
+       "date": "2026-12-26",
+       "tvl": 15409204,
+       "apy": 6.72
+      },
+      {
+       "date": "2026-12-27",
+       "tvl": 19566529,
+       "apy": 6.74
+      },
+      {
+       "date": "2026-12-28",
+       "tvl": 20511965,
+       "apy": 6.52
+      },
+      {
+       "date": "2026-12-29",
+       "tvl": 21589943,
+       "apy": 6.52
+      },
+      {
+       "date": "2026-12-30",
+       "tvl": 22153498,
+       "apy": 6.29
+      },
+      {
+       "date": "2026-12-31",
+       "tvl": 21960427,
+       "apy": 6.07
+      },
+      {
+       "date": "2027-01-01",
+       "tvl": 15579520,
+       "apy": 6.07
+      }
+     ]
+    },
+    "rules": [
+     "tvl_outflow"
+    ]
+   },
+   {
+    "vaultId": "morpho:8453:0xcc4e96a59599a121014cb3351eaac44020aced29",
+    "name": "Morpho Re7 Venice ecosystem USDC",
+    "chainId": 8453,
+    "protocolId": "morpho",
+    "asset": "USDC",
+    "id": "2027-01-01:tvl_inflow:morpho:8453:0xcc4e96a59599a121014cb3351eaac44020aced29",
+    "date": "2027-01-01",
+    "rule": "tvl_inflow",
+    "severity": "info",
+    "headline": "TVL in $4.6M (26%) in one day ($17.6M → $22.3M)",
+    "scoreBefore": 69,
+    "scoreAfter": 69,
+    "bandBefore": "Balanced",
+    "bandAfter": "Balanced",
+    "apyBefore": 8,
+    "apyAfter": 8.94,
+    "tvlBefore": 17649403,
+    "tvlAfter": 22282164,
+    "evidence": [
+     "sustainability -4.0",
+     "yield -3.6"
+    ],
+    "comparedWith": "2026-12-31",
+    "detail": {
+     "pillarsBefore": {
+      "yield": 65.89,
+      "safety": 61.51,
+      "liquidity": 100,
+      "sustainability": 76.64
+     },
+     "pillarsAfter": {
+      "yield": 62.29,
+      "safety": 61.35,
+      "liquidity": 100,
+      "sustainability": 72.65
+     },
+     "withdrawableBefore": 10379420,
+     "withdrawableAfter": 15879296,
+     "utilizationBefore": null,
+     "utilizationAfter": null,
+     "series": [
+      {
+       "date": "2026-12-03",
+       "tvl": 3686353,
+       "apy": 12.87
+      },
+      {
+       "date": "2026-12-04",
+       "tvl": 4953703,
+       "apy": 12.34
+      },
+      {
+       "date": "2026-12-05",
+       "tvl": 3800889,
+       "apy": 10.95
+      },
+      {
+       "date": "2026-12-06",
+       "tvl": 4125327,
+       "apy": 16.51
+      },
+      {
+       "date": "2026-12-07",
+       "tvl": 4990547,
+       "apy": 14.39
+      },
+      {
+       "date": "2026-12-08",
+       "tvl": 5068837,
+       "apy": 10.51
+      },
+      {
+       "date": "2026-12-09",
+       "tvl": 5391957,
+       "apy": 9.44
+      },
+      {
+       "date": "2026-12-10",
+       "tvl": 6343576,
+       "apy": 8.52
+      },
+      {
+       "date": "2026-12-11",
+       "tvl": 6224353,
+       "apy": 8.38
+      },
+      {
+       "date": "2026-12-12",
+       "tvl": 7076569,
+       "apy": 7.42
+      },
+      {
+       "date": "2026-12-13",
+       "tvl": 6885497,
+       "apy": 8.49
+      },
+      {
+       "date": "2026-12-14",
+       "tvl": 6953107,
+       "apy": 8.64
+      },
+      {
+       "date": "2026-12-15",
+       "tvl": 7138229,
+       "apy": 7.44
+      },
+      {
+       "date": "2026-12-16",
+       "tvl": 7541471,
+       "apy": 10.72
+      },
+      {
+       "date": "2026-12-17",
+       "tvl": 6791397,
+       "apy": 10.52
+      },
+      {
+       "date": "2026-12-18",
+       "tvl": 6584664,
+       "apy": 17.79
+      },
+      {
+       "date": "2026-12-19",
+       "tvl": 6946218,
+       "apy": 20.22
+      },
+      {
+       "date": "2026-12-20",
+       "tvl": 7729509,
+       "apy": 14.39
+      },
+      {
+       "date": "2026-12-21",
+       "tvl": 9139493,
+       "apy": 8.8
+      },
+      {
+       "date": "2026-12-22",
+       "tvl": 9861930,
+       "apy": 7.51
+      },
+      {
+       "date": "2026-12-23",
+       "tvl": 10945226,
+       "apy": 9.17
+      },
+      {
+       "date": "2026-12-24",
+       "tvl": 12396869,
+       "apy": 9.32
+      },
+      {
+       "date": "2026-12-25",
+       "tvl": 14541533,
+       "apy": 8.31
+      },
+      {
+       "date": "2026-12-26",
+       "tvl": 15180218,
+       "apy": 7.51
+      },
+      {
+       "date": "2026-12-27",
+       "tvl": 13723316,
+       "apy": 7.9
+      },
+      {
+       "date": "2026-12-28",
+       "tvl": 13767480,
+       "apy": 7.78
+      },
+      {
+       "date": "2026-12-29",
+       "tvl": 13697361,
+       "apy": 8.47
+      },
+      {
+       "date": "2026-12-30",
+       "tvl": 14762536,
+       "apy": 7.87
+      },
+      {
+       "date": "2026-12-31",
+       "tvl": 17649403,
+       "apy": 8
+      },
+      {
+       "date": "2027-01-01",
+       "tvl": 22282164,
+       "apy": 8.94
+      }
+     ]
+    },
+    "rules": [
+     "tvl_inflow"
+    ]
+   },
+   {
+    "vaultId": "aave-v3:8453:0x80a94c36747cf51b2fbabdff045f6d22c1930ed1",
+    "name": "Aave V3 WRSETH",
+    "chainId": 8453,
+    "protocolId": "aave-v3",
+    "asset": "wrsETH",
+    "id": "2027-01-01:tvl_inflow:aave-v3:8453:0x80a94c36747cf51b2fbabdff045f6d22c1930ed1",
+    "date": "2027-01-01",
+    "rule": "tvl_inflow",
+    "severity": "info",
+    "headline": "TVL in $12.6M (185%) in one day ($6.8M → $19.4M)",
+    "scoreBefore": 80.46,
+    "scoreAfter": 81.1,
     "bandBefore": "Conservative",
     "bandAfter": "Conservative",
     "apyBefore": 0,
     "apyAfter": 0,
-    "tvlBefore": 14865373,
-    "tvlAfter": 6803643,
+    "tvlBefore": 6803643,
+    "tvlAfter": 19379424,
     "evidence": [
-     "safety -2.9"
+     "safety +1.8"
     ],
-    "comparedWith": "2026-12-30",
+    "comparedWith": "2026-12-31",
     "detail": {
      "pillarsBefore": {
-      "yield": 100,
-      "safety": 84.52,
-      "liquidity": 100,
-      "sustainability": 53.91
-     },
-     "pillarsAfter": {
       "yield": 100,
       "safety": 81.59,
       "liquidity": 100,
       "sustainability": 53.91
      },
-     "withdrawableBefore": 14865373,
-     "withdrawableAfter": 6803643,
+     "pillarsAfter": {
+      "yield": 100,
+      "safety": 83.35,
+      "liquidity": 100,
+      "sustainability": 53.91
+     },
+     "withdrawableBefore": 6803643,
+     "withdrawableAfter": 19379424,
      "utilizationBefore": 0,
      "utilizationAfter": 0,
      "series": [
-      {
-       "date": "2026-12-02",
-       "tvl": 17422830,
-       "apy": 0
-      },
       {
        "date": "2026-12-03",
        "tvl": 18620804,
@@ -551,823 +1121,45 @@
        "date": "2026-12-31",
        "tvl": 6803643,
        "apy": 0
-      }
-     ]
-    },
-    "rules": [
-     "tvl_outflow"
-    ]
-   },
-   {
-    "vaultId": "morpho:1:0xa0804346780b4c2e3be118ac957d1db82f9d7484",
-    "name": "Morpho Smokehouse USDT",
-    "chainId": 1,
-    "protocolId": "morpho",
-    "asset": "USDT",
-    "id": "2026-12-31:tvl_outflow:morpho:1:0xa0804346780b4c2e3be118ac957d1db82f9d7484",
-    "date": "2026-12-31",
-    "rule": "tvl_outflow",
-    "severity": "medium",
-    "headline": "TVL out $4.8M (25%) in one day ($18.9M → $14.2M)",
-    "scoreBefore": 87.13,
-    "scoreAfter": 86.84,
-    "bandBefore": "Conservative",
-    "bandAfter": "Conservative",
-    "apyBefore": 1.94,
-    "apyAfter": 2.13,
-    "tvlBefore": 18920387,
-    "tvlAfter": 14161257,
-    "evidence": [],
-    "comparedWith": "2026-12-30",
-    "detail": {
-     "pillarsBefore": {
-      "yield": 75.47,
-      "safety": 87.79,
-      "liquidity": 100,
-      "sustainability": 86.53
-     },
-     "pillarsAfter": {
-      "yield": 75.47,
-      "safety": 87.2,
-      "liquidity": 100,
-      "sustainability": 86.19
-     },
-     "withdrawableBefore": 17642294,
-     "withdrawableAfter": 12955058,
-     "utilizationBefore": null,
-     "utilizationAfter": null,
-     "series": [
-      {
-       "date": "2026-12-02",
-       "tvl": 19739371,
-       "apy": 3.87
-      },
-      {
-       "date": "2026-12-03",
-       "tvl": 19734082,
-       "apy": 3.83
-      },
-      {
-       "date": "2026-12-04",
-       "tvl": 19671685,
-       "apy": 4.62
-      },
-      {
-       "date": "2026-12-05",
-       "tvl": 19675597,
-       "apy": 4.04
-      },
-      {
-       "date": "2026-12-06",
-       "tvl": 19679170,
-       "apy": 5.2
-      },
-      {
-       "date": "2026-12-07",
-       "tvl": 19671304,
-       "apy": 4
-      },
-      {
-       "date": "2026-12-08",
-       "tvl": 19680391,
-       "apy": 4.08
-      },
-      {
-       "date": "2026-12-09",
-       "tvl": 19677775,
-       "apy": 3.61
-      },
-      {
-       "date": "2026-12-10",
-       "tvl": 19689428,
-       "apy": 3.5
-      },
-      {
-       "date": "2026-12-11",
-       "tvl": 19688646,
-       "apy": 3.53
-      },
-      {
-       "date": "2026-12-12",
-       "tvl": 19689678,
-       "apy": 2.8
-      },
-      {
-       "date": "2026-12-13",
-       "tvl": 19696895,
-       "apy": 2.55
-      },
-      {
-       "date": "2026-12-14",
-       "tvl": 19644398,
-       "apy": 2.38
-      },
-      {
-       "date": "2026-12-15",
-       "tvl": 19643703,
-       "apy": 2.53
-      },
-      {
-       "date": "2026-12-16",
-       "tvl": 19633084,
-       "apy": 2.33
-      },
-      {
-       "date": "2026-12-17",
-       "tvl": 19575910,
-       "apy": 2.37
-      },
-      {
-       "date": "2026-12-18",
-       "tvl": 19578720,
-       "apy": 2.2
-      },
-      {
-       "date": "2026-12-19",
-       "tvl": 19584788,
-       "apy": 2.19
-      },
-      {
-       "date": "2026-12-20",
-       "tvl": 19589435,
-       "apy": 2.23
-      },
-      {
-       "date": "2026-12-21",
-       "tvl": 19589952,
-       "apy": 2.21
-      },
-      {
-       "date": "2026-12-22",
-       "tvl": 19587328,
-       "apy": 2.18
-      },
-      {
-       "date": "2026-12-23",
-       "tvl": 19586597,
-       "apy": 2.08
-      },
-      {
-       "date": "2026-12-24",
-       "tvl": 19587993,
-       "apy": 2.35
-      },
-      {
-       "date": "2026-12-25",
-       "tvl": 18921151,
-       "apy": 2.37
-      },
-      {
-       "date": "2026-12-26",
-       "tvl": 18922444,
-       "apy": 2.28
-      },
-      {
-       "date": "2026-12-27",
-       "tvl": 18921104,
-       "apy": 1.97
-      },
-      {
-       "date": "2026-12-28",
-       "tvl": 18923731,
-       "apy": 1.96
-      },
-      {
-       "date": "2026-12-29",
-       "tvl": 18918708,
-       "apy": 1.96
-      },
-      {
-       "date": "2026-12-30",
-       "tvl": 18920387,
-       "apy": 1.94
-      },
-      {
-       "date": "2026-12-31",
-       "tvl": 14161257,
-       "apy": 2.13
-      }
-     ]
-    },
-    "rules": [
-     "tvl_outflow"
-    ]
-   },
-   {
-    "vaultId": "morpho:1:0x355a1c6a3f1946d4dbd7ce932492925ab9f261a7",
-    "name": "Morpho YO Ecosystem Vault",
-    "chainId": 1,
-    "protocolId": "morpho",
-    "asset": "USDC",
-    "id": "2026-12-31:band_upgrade:morpho:1:0x355a1c6a3f1946d4dbd7ce932492925ab9f261a7",
-    "date": "2026-12-31",
-    "rule": "band_upgrade",
-    "severity": "info",
-    "headline": "Upgraded Balanced → Conservative, held two days (score 61.4 → 78.9)",
-    "scoreBefore": 61.43,
-    "scoreAfter": 78.88,
-    "bandBefore": "Balanced",
-    "bandAfter": "Conservative",
-    "apyBefore": 5.71,
-    "apyAfter": 8.9,
-    "tvlBefore": 13398496,
-    "tvlAfter": 16660114,
-    "evidence": [
-     "liquidity +55.3",
-     "sustainability +18.4"
-    ],
-    "comparedWith": "2026-12-29",
-    "detail": {
-     "pillarsBefore": {
-      "yield": 80.3,
-      "safety": 73.84,
-      "liquidity": 40.14,
-      "sustainability": 52.39
-     },
-     "pillarsAfter": {
-      "yield": 81.29,
-      "safety": 74.91,
-      "liquidity": 95.41,
-      "sustainability": 70.78
-     },
-     "withdrawableBefore": 1009597,
-     "withdrawableAfter": 6799153,
-     "utilizationBefore": null,
-     "utilizationAfter": null,
-     "series": [
-      {
-       "date": "2026-12-02",
-       "tvl": 6538552,
-       "apy": 8.98
-      },
-      {
-       "date": "2026-12-03",
-       "tvl": 6977839,
-       "apy": 7.05
-      },
-      {
-       "date": "2026-12-04",
-       "tvl": 6848132,
-       "apy": 9.12
-      },
-      {
-       "date": "2026-12-05",
-       "tvl": 7347383,
-       "apy": 8.26
-      },
-      {
-       "date": "2026-12-06",
-       "tvl": 7273266,
-       "apy": 8.73
-      },
-      {
-       "date": "2026-12-07",
-       "tvl": 7026381,
-       "apy": 8.6
-      },
-      {
-       "date": "2026-12-08",
-       "tvl": 6168507,
-       "apy": 9.47
-      },
-      {
-       "date": "2026-12-09",
-       "tvl": 5966958,
-       "apy": 9.13
-      },
-      {
-       "date": "2026-12-10",
-       "tvl": 6013471,
-       "apy": 10.86
-      },
-      {
-       "date": "2026-12-11",
-       "tvl": 6369199,
-       "apy": 9.24
-      },
-      {
-       "date": "2026-12-12",
-       "tvl": 7235182,
-       "apy": 9.17
-      },
-      {
-       "date": "2026-12-13",
-       "tvl": 9508234,
-       "apy": 9.21
-      },
-      {
-       "date": "2026-12-14",
-       "tvl": 10244541,
-       "apy": 9.29
-      },
-      {
-       "date": "2026-12-15",
-       "tvl": 12881177,
-       "apy": 9.19
-      },
-      {
-       "date": "2026-12-16",
-       "tvl": 13305441,
-       "apy": 8.95
-      },
-      {
-       "date": "2026-12-17",
-       "tvl": 12320131,
-       "apy": 9
-      },
-      {
-       "date": "2026-12-18",
-       "tvl": 13718114,
-       "apy": 9.07
-      },
-      {
-       "date": "2026-12-19",
-       "tvl": 14465012,
-       "apy": 8.99
-      },
-      {
-       "date": "2026-12-20",
-       "tvl": 14781061,
-       "apy": 8.86
-      },
-      {
-       "date": "2026-12-21",
-       "tvl": 14984672,
-       "apy": 8.94
-      },
-      {
-       "date": "2026-12-22",
-       "tvl": 15318775,
-       "apy": 9.28
-      },
-      {
-       "date": "2026-12-23",
-       "tvl": 14709664,
-       "apy": 9.01
-      },
-      {
-       "date": "2026-12-24",
-       "tvl": 14824807,
-       "apy": 8.97
-      },
-      {
-       "date": "2026-12-25",
-       "tvl": 14937544,
-       "apy": 9
-      },
-      {
-       "date": "2026-12-26",
-       "tvl": 13583648,
-       "apy": 8.93
-      },
-      {
-       "date": "2026-12-27",
-       "tvl": 14363212,
-       "apy": 9.09
-      },
-      {
-       "date": "2026-12-28",
-       "tvl": 15101841,
-       "apy": 9.04
-      },
-      {
-       "date": "2026-12-29",
-       "tvl": 13398496,
-       "apy": 5.71
-      },
-      {
-       "date": "2026-12-30",
-       "tvl": 15720948,
-       "apy": 9.82
-      },
-      {
-       "date": "2026-12-31",
-       "tvl": 16660114,
-       "apy": 8.9
-      }
-     ]
-    },
-    "rules": [
-     "band_upgrade"
-    ]
-   },
-   {
-    "vaultId": "morpho:8453:0xa0e430870c4604ccfc7b38ca7845b1ff653d0ff1",
-    "name": "Morpho Moonwell Flagship ETH",
-    "chainId": 8453,
-    "protocolId": "morpho",
-    "asset": "WETH",
-    "id": "2026-12-31:tvl_inflow:morpho:8453:0xa0e430870c4604ccfc7b38ca7845b1ff653d0ff1",
-    "date": "2026-12-31",
-    "rule": "tvl_inflow",
-    "severity": "info",
-    "headline": "TVL in $512K (21%) in one day ($2.4M → $2.9M)",
-    "scoreBefore": 85.29,
-    "scoreAfter": 87.88,
-    "bandBefore": "Conservative",
-    "bandAfter": "Conservative",
-    "apyBefore": 1.62,
-    "apyAfter": 1.53,
-    "tvlBefore": 2410665,
-    "tvlAfter": 2922224,
-    "evidence": [
-     "sustainability +7.8",
-     "liquidity +2.2"
-    ],
-    "comparedWith": "2026-12-30",
-    "detail": {
-     "pillarsBefore": {
-      "yield": 97.45,
-      "safety": 80.82,
-      "liquidity": 94.08,
-      "sustainability": 76.07
-     },
-     "pillarsAfter": {
-      "yield": 97.8,
-      "safety": 81.28,
-      "liquidity": 96.24,
-      "sustainability": 83.9
-     },
-     "withdrawableBefore": 919708,
-     "withdrawableAfter": 1241137,
-     "utilizationBefore": null,
-     "utilizationAfter": null,
-     "series": [
-      {
-       "date": "2026-12-02",
-       "tvl": 2928314,
-       "apy": 1.37
-      },
-      {
-       "date": "2026-12-03",
-       "tvl": 2892239,
-       "apy": 1.38
-      },
-      {
-       "date": "2026-12-04",
-       "tvl": 2963906,
-       "apy": 1.82
-      },
-      {
-       "date": "2026-12-05",
-       "tvl": 2535466,
-       "apy": 1.3
-      },
-      {
-       "date": "2026-12-06",
-       "tvl": 2415298,
-       "apy": 2.75
-      },
-      {
-       "date": "2026-12-07",
-       "tvl": 2612665,
-       "apy": 1.62
-      },
-      {
-       "date": "2026-12-08",
-       "tvl": 2286963,
-       "apy": 1.62
-      },
-      {
-       "date": "2026-12-09",
-       "tvl": 2245774,
-       "apy": 1.66
-      },
-      {
-       "date": "2026-12-10",
-       "tvl": 2319428,
-       "apy": 1.63
-      },
-      {
-       "date": "2026-12-11",
-       "tvl": 2232877,
-       "apy": 1.67
-      },
-      {
-       "date": "2026-12-12",
-       "tvl": 2217691,
-       "apy": 1.67
-      },
-      {
-       "date": "2026-12-13",
-       "tvl": 2228678,
-       "apy": 1.66
-      },
-      {
-       "date": "2026-12-14",
-       "tvl": 2257361,
-       "apy": 1.66
-      },
-      {
-       "date": "2026-12-15",
-       "tvl": 2118911,
-       "apy": 1.67
-      },
-      {
-       "date": "2026-12-16",
-       "tvl": 2127064,
-       "apy": 1.67
-      },
-      {
-       "date": "2026-12-17",
-       "tvl": 2076258,
-       "apy": 1.65
-      },
-      {
-       "date": "2026-12-18",
-       "tvl": 2223281,
-       "apy": 1.65
-      },
-      {
-       "date": "2026-12-19",
-       "tvl": 2795852,
-       "apy": 1.61
-      },
-      {
-       "date": "2026-12-20",
-       "tvl": 2899864,
-       "apy": 1.39
-      },
-      {
-       "date": "2026-12-21",
-       "tvl": 2858702,
-       "apy": 1.44
-      },
-      {
-       "date": "2026-12-22",
-       "tvl": 2755791,
-       "apy": 1.49
-      },
-      {
-       "date": "2026-12-23",
-       "tvl": 2890855,
-       "apy": 1.41
-      },
-      {
-       "date": "2026-12-24",
-       "tvl": 2830018,
-       "apy": 1.41
-      },
-      {
-       "date": "2026-12-25",
-       "tvl": 2466579,
-       "apy": 1.62
-      },
-      {
-       "date": "2026-12-26",
-       "tvl": 2513852,
-       "apy": 1.65
-      },
-      {
-       "date": "2026-12-27",
-       "tvl": 2492436,
-       "apy": 1.63
-      },
-      {
-       "date": "2026-12-28",
-       "tvl": 2482330,
-       "apy": 1.62
-      },
-      {
-       "date": "2026-12-29",
-       "tvl": 2471209,
-       "apy": 1.6
-      },
-      {
-       "date": "2026-12-30",
-       "tvl": 2410665,
-       "apy": 1.62
       },
       {
-       "date": "2026-12-31",
-       "tvl": 2922224,
-       "apy": 1.53
+       "date": "2027-01-01",
+       "tvl": 19379424,
+       "apy": 0
       }
      ]
     },
     "rules": [
      "tvl_inflow"
     ]
-   },
-   {
-    "vaultId": "morpho:1:0xbeeff89abb7815ccd5182bd1ff82c4a4f8fcb13d",
-    "name": "Morpho Steakhouse High Yield Instant",
-    "chainId": 1,
-    "protocolId": "morpho",
-    "asset": "AUSD",
-    "id": "2026-12-31:band_upgrade:morpho:1:0xbeeff89abb7815ccd5182bd1ff82c4a4f8fcb13d",
-    "date": "2026-12-31",
-    "rule": "band_upgrade",
-    "severity": "info",
-    "headline": "Upgraded Balanced → Conservative, held two days (score 60.9 → 72.5)",
-    "scoreBefore": 60.91,
-    "scoreAfter": 72.5,
-    "bandBefore": "Balanced",
-    "bandAfter": "Conservative",
-    "apyBefore": 3.32,
-    "apyAfter": 2.17,
-    "tvlBefore": 1531216,
-    "tvlAfter": 1460438,
-    "evidence": [
-     "liquidity +22.1",
-     "sustainability +21.2"
-    ],
-    "comparedWith": "2026-12-29",
-    "detail": {
-     "pillarsBefore": {
-      "yield": 90.15,
-      "safety": 70.99,
-      "liquidity": 50.98,
-      "sustainability": 39.51
-     },
-     "pillarsAfter": {
-      "yield": 90.07,
-      "safety": 71.68,
-      "liquidity": 73.11,
-      "sustainability": 60.68
-     },
-     "withdrawableBefore": 159137,
-     "withdrawableAfter": 281062,
-     "utilizationBefore": null,
-     "utilizationAfter": null,
-     "series": [
-      {
-       "date": "2026-12-02",
-       "tvl": 444893,
-       "apy": 4.44
-      },
-      {
-       "date": "2026-12-03",
-       "tvl": 444708,
-       "apy": 3.57
-      },
-      {
-       "date": "2026-12-04",
-       "tvl": 439684,
-       "apy": 2.55
-      },
-      {
-       "date": "2026-12-05",
-       "tvl": 439720,
-       "apy": 2.57
-      },
-      {
-       "date": "2026-12-06",
-       "tvl": 439743,
-       "apy": 2.83
-      },
-      {
-       "date": "2026-12-07",
-       "tvl": 438709,
-       "apy": 2.52
-      },
-      {
-       "date": "2026-12-08",
-       "tvl": 438637,
-       "apy": 4.03
-      },
-      {
-       "date": "2026-12-09",
-       "tvl": 438620,
-       "apy": 3.04
-      },
-      {
-       "date": "2026-12-10",
-       "tvl": 438866,
-       "apy": 4.19
-      },
-      {
-       "date": "2026-12-11",
-       "tvl": 2318698,
-       "apy": 0.72
-      },
-      {
-       "date": "2026-12-12",
-       "tvl": 2319207,
-       "apy": 0.49
-      },
-      {
-       "date": "2026-12-13",
-       "tvl": 2319546,
-       "apy": 1.17
-      },
-      {
-       "date": "2026-12-14",
-       "tvl": 2319139,
-       "apy": 1.63
-      },
-      {
-       "date": "2026-12-15",
-       "tvl": 2065259,
-       "apy": 2.73
-      },
-      {
-       "date": "2026-12-16",
-       "tvl": 2064897,
-       "apy": 6.63
-      },
-      {
-       "date": "2026-12-17",
-       "tvl": 2064097,
-       "apy": 2.78
-      },
-      {
-       "date": "2026-12-18",
-       "tvl": 1886578,
-       "apy": 3.28
-      },
-      {
-       "date": "2026-12-19",
-       "tvl": 1887899,
-       "apy": 2.48
-      },
-      {
-       "date": "2026-12-20",
-       "tvl": 1888104,
-       "apy": 2.33
-      },
-      {
-       "date": "2026-12-21",
-       "tvl": 1888788,
-       "apy": 2.33
-      },
-      {
-       "date": "2026-12-22",
-       "tvl": 1887956,
-       "apy": 2.34
-      },
-      {
-       "date": "2026-12-23",
-       "tvl": 1887882,
-       "apy": 2.38
-      },
-      {
-       "date": "2026-12-24",
-       "tvl": 1886786,
-       "apy": 2.45
-      },
-      {
-       "date": "2026-12-25",
-       "tvl": 1887997,
-       "apy": 2.36
-      },
-      {
-       "date": "2026-12-26",
-       "tvl": 1708999,
-       "apy": 2.73
-      },
-      {
-       "date": "2026-12-27",
-       "tvl": 1708732,
-       "apy": 6.08
-      },
-      {
-       "date": "2026-12-28",
-       "tvl": 1709827,
-       "apy": 4.82
-      },
-      {
-       "date": "2026-12-29",
-       "tvl": 1531216,
-       "apy": 3.32
-      },
-      {
-       "date": "2026-12-30",
-       "tvl": 1460453,
-       "apy": 5.59
-      },
-      {
-       "date": "2026-12-31",
-       "tvl": 1460438,
-       "apy": 2.17
-      }
-     ]
-    },
-    "rules": [
-     "band_upgrade"
-    ]
    }
   ],
   "suppressed": [],
   "counts": {
    "movements": {
-    "band_down": 1,
-    "score_down": 2,
-    "tvl_out": 5,
-    "apy_drop": 2,
-    "band_up": 5,
-    "score_up": 5,
-    "tvl_in": 5,
+    "band_down": 5,
+    "score_down": 4,
+    "tvl_out": 4,
+    "apy_drop": 3,
+    "band_up": 2,
+    "score_up": 2,
+    "tvl_in": 4,
     "apy_jump": 1
    },
    "alerts": {
     "tvl_outflow": 2,
-    "band_upgrade": 2,
-    "tvl_inflow": 1
+    "tvl_inflow": 2
    }
   }
  },
  "days": [
+  {
+   "date": "2027-01-01",
+   "scorerVersion": "2.4.1",
+   "basis": "same-version",
+   "movements": 25,
+   "alerts": 4
+  },
   {
    "date": "2026-12-31",
    "scorerVersion": "2.4.1",
@@ -1433,6 +1225,111 @@
   }
  ],
  "alerts": [
+  {
+   "vaultId": "yearn-v3:1:0x182863131f9a4630ff9e27830d945b1413e347e8",
+   "name": "Yearn V3 USDS-1 yVault",
+   "chainId": 1,
+   "protocolId": "yearn-v3",
+   "asset": "USDS",
+   "id": "2027-01-01:tvl_outflow:yearn-v3:1:0x182863131f9a4630ff9e27830d945b1413e347e8",
+   "date": "2027-01-01",
+   "rule": "tvl_outflow",
+   "severity": "medium",
+   "headline": "TVL out $6.4M (26%) in one day ($24.9M → $18.5M)",
+   "scoreBefore": 88.92,
+   "scoreAfter": 88.68,
+   "bandBefore": "Conservative",
+   "bandAfter": "Conservative",
+   "apyBefore": 6.3,
+   "apyAfter": 6.22,
+   "tvlBefore": 24911635,
+   "tvlAfter": 18543713,
+   "evidence": [],
+   "comparedWith": "2026-12-31",
+   "rules": [
+    "tvl_outflow"
+   ]
+  },
+  {
+   "vaultId": "yearn-v3:1:0xc9f01b5c6048b064e6d925d1c2d7206d4feef8a3",
+   "name": "Yearn V3 Spark USDS Compounder",
+   "chainId": 1,
+   "protocolId": "yearn-v3",
+   "asset": "USDS",
+   "id": "2027-01-01:tvl_outflow:yearn-v3:1:0xc9f01b5c6048b064e6d925d1c2d7206d4feef8a3",
+   "date": "2027-01-01",
+   "rule": "tvl_outflow",
+   "severity": "medium",
+   "headline": "TVL out $6.4M (29%) in one day ($22.0M → $15.6M)",
+   "scoreBefore": 87.55,
+   "scoreAfter": 87.37,
+   "bandBefore": "Conservative",
+   "bandAfter": "Conservative",
+   "apyBefore": 6.07,
+   "apyAfter": 6.07,
+   "tvlBefore": 21960427,
+   "tvlAfter": 15579520,
+   "evidence": [],
+   "comparedWith": "2026-12-31",
+   "rules": [
+    "tvl_outflow"
+   ]
+  },
+  {
+   "vaultId": "morpho:8453:0xcc4e96a59599a121014cb3351eaac44020aced29",
+   "name": "Morpho Re7 Venice ecosystem USDC",
+   "chainId": 8453,
+   "protocolId": "morpho",
+   "asset": "USDC",
+   "id": "2027-01-01:tvl_inflow:morpho:8453:0xcc4e96a59599a121014cb3351eaac44020aced29",
+   "date": "2027-01-01",
+   "rule": "tvl_inflow",
+   "severity": "info",
+   "headline": "TVL in $4.6M (26%) in one day ($17.6M → $22.3M)",
+   "scoreBefore": 69,
+   "scoreAfter": 69,
+   "bandBefore": "Balanced",
+   "bandAfter": "Balanced",
+   "apyBefore": 8,
+   "apyAfter": 8.94,
+   "tvlBefore": 17649403,
+   "tvlAfter": 22282164,
+   "evidence": [
+    "sustainability -4.0",
+    "yield -3.6"
+   ],
+   "comparedWith": "2026-12-31",
+   "rules": [
+    "tvl_inflow"
+   ]
+  },
+  {
+   "vaultId": "aave-v3:8453:0x80a94c36747cf51b2fbabdff045f6d22c1930ed1",
+   "name": "Aave V3 WRSETH",
+   "chainId": 8453,
+   "protocolId": "aave-v3",
+   "asset": "wrsETH",
+   "id": "2027-01-01:tvl_inflow:aave-v3:8453:0x80a94c36747cf51b2fbabdff045f6d22c1930ed1",
+   "date": "2027-01-01",
+   "rule": "tvl_inflow",
+   "severity": "info",
+   "headline": "TVL in $12.6M (185%) in one day ($6.8M → $19.4M)",
+   "scoreBefore": 80.46,
+   "scoreAfter": 81.1,
+   "bandBefore": "Conservative",
+   "bandAfter": "Conservative",
+   "apyBefore": 0,
+   "apyAfter": 0,
+   "tvlBefore": 6803643,
+   "tvlAfter": 19379424,
+   "evidence": [
+    "safety +1.8"
+   ],
+   "comparedWith": "2026-12-31",
+   "rules": [
+    "tvl_inflow"
+   ]
+  },
   {
    "vaultId": "aave-v3:8453:0x80a94c36747cf51b2fbabdff045f6d22c1930ed1",
    "name": "Aave V3 WRSETH",
